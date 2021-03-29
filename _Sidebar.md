@@ -1,4 +1,4 @@
-1. ![Installation guide](https://github.com/ConceptaNjolima/Afro-Fem-coders-phones/wiki/Installation-Guide)
+1. [Installation guide](https://github.com/ConceptaNjolima/Afro-Fem-coders-phones/wiki/Installation-Guide)
 1. Introduction to HTML
 > *  1.What is HTML and its relevance
 > * HTML structure (header, title, body)
