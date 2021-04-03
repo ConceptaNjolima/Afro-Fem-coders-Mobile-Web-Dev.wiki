@@ -29,7 +29,7 @@ I hope they help you with the Design Challenge.
 
 4. Image tag:
 > * https://www.youtube.com/watch?v=Qerz5CQa2A8&ab_channel=LearnWebCode
-> * https://github.com/ConceptaNjolima/Afro-Fem-coders-phones/wiki/Design-Challenge-1:-Personal-Portfolio
+> * https://www.youtube.com/watch?v=L0LJyqKZgDM
 
 5. Video tag
 > https://www.youtube.com/watch?v=x4r7af2Lcmw
