@@ -33,4 +33,4 @@ Let’s use an example: To display text in a paragraph on a website, in the html
 ### Conclusion
 From our knowledge of HTMl tags, this week we will develop our first design challenge.
 
-![a gif with a woman saying let's go](https://media.giphy.com/media/Z9EvIRmLEOS3JNFeVb/giphy.gif)
+![a gif with a woman saying let's go](https://media.giphy.com/media/XDSBGwnjvTpoZGJhxY/giphy.gif)
