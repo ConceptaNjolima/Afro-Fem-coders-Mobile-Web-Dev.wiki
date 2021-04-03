@@ -17,15 +17,17 @@ Let’s use an example: To display text in a paragraph on a website, in the html
 
 ## HTML Tags
 
-Read about the paragraph, heading, and link tags on the [W3Schools](https://www.w3schools.com/html/html_basic.asp) website.
+1. Read about the paragraph, heading, and link tags on the [W3Schools](https://www.w3schools.com/html/html_basic.asp) website.
 
-1. W3Schools offers options of seeing how the HTMl code work with the “Try it Yourself” button. Definitely utilize that and feel free to edit the code to see the changes. 
+> W3Schools offers options of seeing how the HTMl code work with the “Try it Yourself” button. Definitely utilize that and feel free to edit the code to see the changes. 
 
-1. Also checkout List tags [here]( https://www.w3schools.com/html/html_lists.asp)
+2. Check out my phone recording on using the image tag in the Spck Editor [here](https://youtu.be/L0LJyqKZgDM)
+
+3. Also checkout List tags [here]( https://www.w3schools.com/html/html_lists.asp)
 > Note that lists will be divided into ordered, unordered, and other lists like description lists. 
 > What's the difference between these categories of lists? 
 
-1. W3 Schools also has some great information about [Video tags](https://www.w3schools.com/html/html5_video.asp ) and [Audio tags](https://www.w3schools.com/html/html5_audio.asp)
+4. W3 Schools also has some great information about [Video tags](https://www.w3schools.com/html/html5_video.asp ) and [Audio tags](https://www.w3schools.com/html/html5_audio.asp)
 
 
 ### Conclusion
