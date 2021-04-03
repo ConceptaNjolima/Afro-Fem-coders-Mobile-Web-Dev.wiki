@@ -29,4 +29,4 @@ Did you have trouble downloading and installing Spck Editor?
 
 ## Voila! You are set up for success
 
-![Git process, pull, push, commit](https://media.giphy.com/media/H4zC1A2FZ0ViA6GcxD/giphy.gif) 
+![a gif showing mission complete](https://media.giphy.com/media/H4zC1A2FZ0ViA6GcxD/giphy.gif) 
