@@ -10,8 +10,9 @@ Creating a hyperlink to an online website
 	<a href=”www.yahoo.com”>My Yahoo</a>
 ```
 
-This line of code will create a hyperlink to yahoo.com. What text will show up on my website though?
- 
+This line of code will create a hyperlink to yahoo.com. 
+
+What text will show up on my website though?
 My Yahoo or www.yahoo.com?
 
 ### 2. Buttons
@@ -143,7 +144,7 @@ So, in html, you can add comments using the `<!--The comment text is here -->`. 
 
 What a Bonus!! 🎉 
 
-More Resources
+## More Resources
 1. [Tables](https://www.youtube.com/watch?v=Zt-mC2Vfeek&ab_channel=PixemWeb)
 2. [Forms](https://www.youtube.com/watch?v=D4jj3HHrnSU)
 
