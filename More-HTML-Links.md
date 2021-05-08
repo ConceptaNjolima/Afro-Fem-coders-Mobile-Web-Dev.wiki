@@ -46,7 +46,7 @@ Juice|3000
 The table above has rows and columns. How many rows and columns are there?
 In the first row we have the titles “Item” and “Cost.
 Then in the second row we have “Rice” and “3000”
-What is in the third row?
+What is in the third row? 🤔 
 
 On the other hand, in the first column we have “Item”, “Rice”, “Beef Stew”, and “Juice”
 What is in the second column?
@@ -54,7 +54,9 @@ What is in the second column?
 Alright! 
 So, how do we create a similar table in html?
 We will use the table tag. But as noticed in the table above, we need a way to let html know the exact order of the different items in the table. 
-To specify order, we will use the <tr> tag which stands for table row, the <th> tag which stands for table head, the <td> tag which stands for table data.
+
+To specify order, we will use the `<tr>` tag which stands for table row, the `<th>` tag which stands for table head, the `<td>` tag which stands for table data.
+
 So the html for creating the table above would look like:
 
 ```html
