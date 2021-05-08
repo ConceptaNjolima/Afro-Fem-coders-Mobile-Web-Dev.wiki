@@ -1,8 +1,5 @@
 ## Design Challenge 1: Personal Portfolio
 
-In this design challenge we will design the Google search page using our knowledge of HTML Tags.
-Since we are just starting our web development journey, we will not worry about the content styling like color, alignment, etc. We will focus on how to get our headings, paragraphs, lists, images, and videos showing.
-
 This week, you will introduce yourself to our pod through creating a personal portfolio website. 
 In this portfolio, you will tell us something about yourself, what’s your name? Hometown? 
 * Telling us about you is always a great place to add an image 😄 
