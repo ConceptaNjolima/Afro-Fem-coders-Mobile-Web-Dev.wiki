@@ -96,7 +96,7 @@ Forms are used to collect user input. For example, everytime you  login in to a 
 How do we implement forms?
 
 You guessed it!
-We use the `<form>` tag
+We use the `<form>` tag 👏 
 	
 Consider the form below
 
@@ -127,7 +127,7 @@ I created the above form using the code below
 Can you identify the opening and closing form, input and label tags?
 
 These tags take different attributes to specify what you want the label, input, or form to do. 
-What attributes are used in the form above?
+What attributes are used in the form above? 🤔 
 	
 ### Other html tags
 
