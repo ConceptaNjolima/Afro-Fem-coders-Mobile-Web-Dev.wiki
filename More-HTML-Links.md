@@ -6,7 +6,7 @@ To add hyperlinks to your website, you use the `<a>` tag. We add an href attribu
 This path could be a link to an online website e.g google.com or a path to a locally stored file.
 Examples:
 Creating a hyperlink to an online website
-```
+```html
 	<a href=”www.yahoo.com”>My Yahoo</a>
 ```
 
@@ -20,7 +20,7 @@ Another common feature on websites is clickable buttons.
 
 Clickable buttons in html are defined using the `<button>` tag
 The code for  creating  a clickable button with the text Submit  is:
-```
+```html
 <button>Submit </button>
 
 ```
@@ -56,7 +56,7 @@ We will use the table tag. But as noticed in the table above, we need a way to l
 To specify order, we will use the <tr> tag which stands for table row, the <th> tag which stands for table head, the <td> tag which stands for table data.
 So the html for creating the table above would look like:
 
-```
+```html
 <table>
 <!-- To create the table-->
   <tr>
@@ -100,10 +100,10 @@ We use the `<form>` tag
 	
 Consider the form below
 
+![Login form](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/blob/master/LoginPhoto.png)
 
-<img src="https://drive.google.com/file/d/1G8K62LcGaGFJ8iDFdooFNjtjeog3uqtJ/preview" height=500 width=500/>
 
-We can note a few things:
+From this form, we see that:
 
 - The form has a heading which is an h1 with text “AfroFem Coders Login”
 - Then, there is a label “Firstname” before the first input field. This label is intended to guide the user on what to put in the first input field.
@@ -113,14 +113,30 @@ We can note a few things:
 
 In the `<form>` html tag, we will specify the label using the `<label>` tag and the input field using the `<input>` field.
 
-These tags take different attributes to specify what you want the label of input, or form to do.
+I created the above form using the code below
+```html
+<form type="submit">
+  <label for="fname">First name:</label><br>
+  <input type="text" name="fname" value="John"><br>
+  <label for="lname">Password:</label><br>
+  <input type="text" name="lname" value="Doe">
+</form>
+```
+**Note:** The `<br>` tag is a break tag that will create a break between the input and the label.
+
+Can you identify the opening and closing form, input and label tags?
+
+These tags take different attributes to specify what you want the label, input, or form to do. 
+What attributes are used in the form above?
 	
-Other html tags
+### Other html tags
+
 There are so many other html tags used to do different things, but the html tags we have so far covered are the fundamental tags in commonly used  in website.
 Is there an element you have seen on a website before, and are curious to know how it is implemented? Let’s talk about it, and we might find an html tag for that element :)
 
-**Bonus!**
+## **Bonus!**
 We all love bonuses. Why not a bonus html tag? 😄 
+
 ### Comment tag
 Comments are a way programmers add notes to their code. The comments are written in a way that the computer will not execute any thing in that format. However, these comments are very important when another person is reading your code, or you are reading your own code after a long time.
 So, in html, you can add comments using the `<!--The comment text is here -->`. So `<!--` is the opening tag and `-->` is the closing tag.
@@ -128,6 +144,7 @@ So, in html, you can add comments using the `<!--The comment text is here -->`. 
 What a Bonus!! 🎉 
 
 More Resources
-
+1. [Tables](https://www.youtube.com/watch?v=Zt-mC2Vfeek&ab_channel=PixemWeb)
+2. [Forms](https://www.youtube.com/watch?v=D4jj3HHrnSU)
 
 
