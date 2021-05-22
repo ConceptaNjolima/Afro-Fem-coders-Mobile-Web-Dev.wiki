@@ -5,7 +5,8 @@
 4. [More HTML Tags](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/More-HTML-Links)
 > - [Design Challenge2: Bakery Website](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Design-Challenge2:-Bakery-website)
 5. [Introduction to Github](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Introduction-to-Github)
-1. Introduction to CSS(Cascading Styling Sheets)
+1. [Introduction to CSS(Cascading Styling Sheets)](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Introduction-to-CSS)
+> - Design Challenge 3: Rebuilding the Google homepage
 1. Advanced HTML
 1. Javascript
 1. Advanced Github
