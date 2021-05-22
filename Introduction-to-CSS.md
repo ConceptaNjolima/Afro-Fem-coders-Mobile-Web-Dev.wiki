@@ -29,6 +29,7 @@ What if we wanted to add styles to a combination of html tags?
 Would we copy and paste that style to all the tags? That sounds tiring and boring already 🤔 
 
 There are quick ways to do this.
+
 **1. Div tags**
 The div tag is a content division tag that enables collecting different html tags together for easy styling. The div tag has no effect on the content or layout of the page until it is styled.
 
