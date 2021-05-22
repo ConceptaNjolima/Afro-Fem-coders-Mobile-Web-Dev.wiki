@@ -39,8 +39,10 @@ The section tag can be used to group content that is related and css styles can 
 
 There are different ways of expressing a length in CSS.
 The most commonly used ways are px(which stands for pixels) and %(percentage).
-![Click here](https://www.w3schools.com/cssref/css_units.asp) to read more about Units in CSS 
-![This video](https://youtu.be/GUeDgQF7AvM) has an excellent explanation on CSS units.
+
+[Click here](https://www.w3schools.com/cssref/css_units.asp) to read more about Units in CSS 
+
+[This video](https://youtu.be/GUeDgQF7AvM) has an excellent explanation on CSS units.
 
 ### CSS colors
 In CSS colors can be explicitly named, say blue, or color values like rgb values can be used.
@@ -52,9 +54,9 @@ An example of using color names, rgb and HEX values is:
 <h1 style="background-color:#ebe834;">Second Heading</h1>
 ```
 
-There is a great description on color values in css ![here](https://www.youtube.com/watch?v=JBRZ3KBfOk8)
+There is a great description on color values in css [here](https://www.youtube.com/watch?v=JBRZ3KBfOk8)
 
-A list of different color names can be accessed ![here](https://www.w3schools.com/colors/colors_names.asp)
+A list of different color names can be accessed [here](https://www.w3schools.com/colors/colors_names.asp)
 
 
 Major CSS styles
@@ -68,4 +70,4 @@ Major CSS styles
 > Specifies the width and height of the element
 
 ### Resource:
-![CSS in 20 minutes](https://www.youtube.com/watch?v=1PnVor36_40)
+1. [CSS in 20 minutes](https://www.youtube.com/watch?v=1PnVor36_40)
