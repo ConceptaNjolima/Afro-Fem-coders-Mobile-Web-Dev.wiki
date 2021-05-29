@@ -7,6 +7,6 @@
 5. [Introduction to Github](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Introduction-to-Github)
 6. [Introduction to CSS(Cascading Styling Sheets)](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Introduction-to-CSS)
 > - [Design Challenge 3: Rebuilding the Google homepage](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Design-Challenge3:-Rebuilding-the-Google-homepage)
-7.[More CSS styles](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/More-CSS-styles)
-> -[Design Challenge 4]()
+7. [More CSS styles](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/More-CSS-styles)
+> - [Design Challenge 4]()
 
