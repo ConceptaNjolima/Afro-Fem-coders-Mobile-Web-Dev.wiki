@@ -99,6 +99,6 @@ table {
 This can also be summarized as:
 
 ```css
-table : border 2px solid black;
+table {border:2px solid black;}
 ```
 ### Resources
