@@ -9,4 +9,6 @@
 > - [Design Challenge 3: Rebuilding the Google homepage](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Design-Challenge3:-Rebuilding-the-Google-homepage)
 7. [More CSS styles](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/More-CSS-styles)
 > - [Design Challenge 4](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Design-Challenge:-Rental-Management-website)
+8. [Introduction to Javascript](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Introduction-to-Javascript)
+> - [Design Challenge 4 addition]()
 
