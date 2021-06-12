@@ -11,4 +11,5 @@
 > - [Design Challenge 4](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Design-Challenge:-Rental-Management-website)
 8. [Introduction to Javascript](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Introduction-to-Javascript)
 > - [Design Challenge 4 addition](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Design-Challenge:-Rental-Management-website)
-
+9. [More Javascript](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/More-Javascript:-Variables-and-loops-in-Javascript)
+> - [Javascript practice 1]()
