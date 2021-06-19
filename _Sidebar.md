@@ -14,4 +14,4 @@
 9. [More Javascript-Variables and loops](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/More-Javascript:-Variables-and-loops-in-Javascript)
 > - [Javascript practice 1](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Javascript-practice)
 10. [More Javascript- Conditionals and Functions](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Javascript-conditionals-and-functions)
->- [Ludo game]()
+>- [Design Challenge 5- Calculator](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Design-challenge5--Calculator-project)
