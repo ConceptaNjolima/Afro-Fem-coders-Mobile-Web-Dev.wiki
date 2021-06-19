@@ -1,7 +1,9 @@
 This week, we will work on developing our own calculator.
 
 What is a calculator? 
+
 According to Concepta 😆 It is a machine that adds, subtracts, multiplies, and divides. Haha!
+
 
 This will be our first project merging our knowledge of html, css, and javascript 💃 
 
