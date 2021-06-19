@@ -6,6 +6,7 @@ To link the javascript file, we will use:
 ```js
 <script src="move.js">
 ```
+
 We will use the script tag to create the link to the Javascript file.
 In the script tag, we will add a ```src``` attribute that will be the name of the source file or the .js file we created.
 
@@ -19,7 +20,7 @@ Summary html document layout with css and js files
 
 <html>
 <head>
-<link rel=”stylesheet” src=”styles.css”></link>
+  <link rel=”stylesheet” src=”styles.css”></link>
 </head>
 <body>
 
@@ -40,10 +41,10 @@ For example: According to the Ugandan law, all persons above the age of 18 years
 
 ```js
 if (age>=18){
-console.log(“You can buy alcohol. Do not drink and drive”);
+  console.log(“You can buy alcohol. Do not drink and drive”);
 }
 else{
-console.log(“Alcohol is not for sell for people under the age of 18. Sorry!“);
+  console.log(“Alcohol is not for sell for people under the age of 18. Sorry!“);
 }
 ```
 
@@ -59,7 +60,7 @@ To define a function:
 
 ```js
 function myFunction(){
-//Write all code here
+ //Write all code here
 };
 
 myFunction()
