@@ -9,7 +9,9 @@ For example:
 This code will create a button whose text will change to Hello when the button is  clicked.
 
 > Do you see what causes the change?
-Yes! The onclick is taking a javascript command to set the document’s inner HTML to ‘Hello’.
+
+Yes! The `onclick` is taking a javascript command to set the document’s inner HTML to ‘Hello’.
+
 > Do you notice the use of single quotation marks inside the double quotation marks?
 
 Alright!
