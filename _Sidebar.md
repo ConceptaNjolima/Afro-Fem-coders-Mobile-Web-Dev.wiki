@@ -15,5 +15,5 @@
 > - [Javascript practice 1](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Javascript-practice)
 10. [More Javascript- Conditionals and Functions](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Javascript-conditionals-and-functions)
 >- [Design Challenge 5- Calculator](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Design-challenge5--Calculator-project)
-11. [More Javascript- Working with the Document Object Model](hhttps://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/Javascript--Working-with-the-Document-Object-model)
+11. [More Javascript- Working with the Document Object Model](https://github.com/ConceptaNjolima/Afro-Fem-coders-Mobile-Web-Dev/wiki/More-Javascript---Working-with-the-Document-Object-model)
 >- [Design Challenge 5- Project planning1]()
