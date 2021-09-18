@@ -21,10 +21,10 @@ Beyond storing your project remotely, do you see other advantages of using Githu
 
 ### Key terms used in Github
 
-Repository: Folder on Github where we will store the project contents from our project
-Add: Allows us to get the file on our phone ready so that they are added to GitHub
-Commit: Same as saving our changes on our local computer(phone)
-Push: Allows us save the changes in the Github repository for that project
+* Repository: Folder on Github where we will store the project contents from our project
+* Add: Allows us to get the file on our phone ready so that they are added to GitHub
+* Commit: Same as saving our changes on our local computer(phone)
+* Push: Allows us save the changes in the Github repository for that project
 
 Check out [this video](https://youtu.be/w3jLJU7DT5E) that has a fun explanation of GitHub.
 
