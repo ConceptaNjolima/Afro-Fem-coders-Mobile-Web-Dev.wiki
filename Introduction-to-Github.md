@@ -30,8 +30,9 @@ Check out [this video](https://youtu.be/w3jLJU7DT5E) that has a fun explanation 
 
 ## To get started
 Register for a GitHub account by clicking [HERE](https://github.com/)
-Post a screenshot of the first screen you see after signing up in our WhatsApp group.
-Great!! Net, we need to create a folder( Called repository) on Github for the project we will be creating in our VS Code. This process is called creating a new repository. 
+
+
+Great!! Next, we need to create a folder( Called repository) on Github for the project we will be creating in our VS Code. This process is called creating a new repository. 
 
 Watch this [video](https://www.youtube.com/watch?v=3Tn58KQvWtU) about creating a repository in VS Code
 
