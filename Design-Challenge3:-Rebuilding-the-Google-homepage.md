@@ -5,6 +5,6 @@ To get started:
 2. Clone that repository in your spck editor
 3. Create an index. html file
 
-You will use your knowledge of Html and CSS to build your version of the google search page shown [here](https://www.google.com)
+You will use your knowledge of Html and CSS to build your version of the google search page shown [here](https://www.google.com). You can replace any images above the Search bar with the Google logo
 
 The Google logo can be found [here](https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png)
