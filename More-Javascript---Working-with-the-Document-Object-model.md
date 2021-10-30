@@ -42,3 +42,9 @@ We can use javascript to extract the information our users enter in HTML forms o
 Read this [great resource](https://developer.mozilla.org/en-US/docs/Learn/Forms/Your_first_form) that explains this well.
 
 We will now go through last week’s design challenge.
+
+Resources:
+1. [Document Object Model](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
+2. [Learn the DOcument Object Model in 18 minutes](https://youtu.be/y17RuWkWdn8)
+3. [Javascript DOM crash course-35 minutes](https://www.youtube.com/watch?v=0ik6X4DJKCc)
+
